@@ -1,0 +1,16 @@
+AgeGroup,CreditRating,Geography,CustomerCount,ChurnRate_Pct
+51-60,Poor,Germany,135,44.44
+51-60,Fair,Germany,48,43.75
+41-50,Poor,Germany,395,42.53
+41-50,Fair,Germany,178,42.13
+51-60,Excellent,Germany,43,39.53
+41-50,Good,Germany,112,35.71
+51-60,Poor,France,265,35.09
+41-50,Excellent,Germany,127,33.86
+41-50,Good,France,226,33.63
+51-60,Fair,France,96,33.33
+51-60,Good,Germany,43,32.56
+41-50,Fair,France,304,31.58
+51-60,Fair,Spain,51,31.37
+41-50,Poor,Spain,369,30.08
+41-50,Excellent,France,201,29.35

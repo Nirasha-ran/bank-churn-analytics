@@ -1,0 +1,12 @@
+# Git Ignore
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+*.db
+!data/processed/bank_analytics.db
+*.pbix
+# Include data and reports as per user project guide
+# !data/raw/bank_churn.csv
+# !data/processed/bank_churn_clean.csv
+# !reports/*.png

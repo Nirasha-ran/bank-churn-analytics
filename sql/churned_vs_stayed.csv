@@ -1,0 +1,3 @@
+Status,TotalCount,AvgBalance,AvgCreditScore,AvgAge,AvgTenure
+Stayed,7630,50829.65,649.06,38.0,5.1
+Churned,2370,49882.91,647.18,41.1,5.1

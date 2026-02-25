@@ -1,0 +1,5 @@
+MemberStatus,Gender,Total,Churned,ChurnRate_Pct
+Inactive,Female,2199,639,29.06
+Inactive,Male,2648,642,24.24
+Active,Female,2310,526,22.77
+Active,Male,2843,563,19.8
